@@ -25,7 +25,7 @@ export class ChatbotComponent implements AfterViewChecked {
   @ViewChild('scrollContainer') private scrollContainer!: ElementRef;
 
   messages = signal<Message[]>([
-    { sender: 'bot', text: '¡Hola! Soy el Asistente IA de URVASEO. ¿En qué puedo ayudarte hoy?' },
+    { sender: 'bot', text: '¡Hola! Soy el Asistente IA de ECOTEC. ¿En qué puedo ayudarte hoy?' },
   ]);
   inputText = signal('');
   isBotTyping = signal(false);

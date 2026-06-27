@@ -58,7 +58,7 @@ export class AuthService {
       throw err;
     }
 
-    const secret = process.env.JWT_SECRET || 'supersecretlongstringforjsonwebtokenurvaseoportal';
+    const secret = process.env.JWT_SECRET || 'supersecretlongstringforjsonwebtokenecotecportal';
     const expires = process.env.JWT_EXPIRES || '2h';
 
     const token = jwt.sign(

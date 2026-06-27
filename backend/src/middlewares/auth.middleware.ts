@@ -19,7 +19,7 @@ export const authMiddleware = (req: AuthenticatedRequest, res: Response, next: N
 
   const token = authHeader.split(' ')[1];
   try {
-    const secret = process.env.JWT_SECRET || 'supersecretlongstringforjsonwebtokenurvaseoportal';
+    const secret = process.env.JWT_SECRET || 'supersecretlongstringforjsonwebtokenecotecportal';
     const decoded = jwt.verify(token, secret) as AuthenticatedRequest['user'];
     req.user = decoded;
     next();

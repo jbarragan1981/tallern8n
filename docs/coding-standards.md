@@ -1,4 +1,4 @@
-# Estándares de código — Portal de Incidencias URVASEO
+# Estándares de código — Portal de Incidencias ECOTEC
 
 > Reglas obligatorias para todo el código del proyecto (backend Node/TS/Express/TypeORM
 > y frontend Angular). El objetivo es código **seguro, limpio, mantenible y que pase el
@@ -108,7 +108,7 @@ El proyecto debe **pasar el Quality Gate** antes de hacer merge.
 Ejemplo de `sonar-project.properties`:
 
 ```properties
-sonar.projectKey=portal-incidencias-urvaseo
+sonar.projectKey=portal-incidencias-ecotec
 sonar.sources=backend/src,frontend/src
 sonar.tests=backend/test,frontend/src
 sonar.test.inclusions=**/*.spec.ts,**/*.test.ts

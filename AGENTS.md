@@ -1,4 +1,4 @@
-# Proyecto: Portal de Incidencias URVASEO
+# Proyecto: Portal de Incidencias ECOTEC
 
 Portal web que reutiliza la base de datos de los Talleres 1 y 5 (n8n + PostgreSQL).
 Permite registro/login, recuperación de contraseña, un dashboard de incidencias y
