@@ -11,7 +11,7 @@ ENV API_URL=$API_URL
 ENV N8N_BOT_WEBHOOK=$N8N_BOT_WEBHOOK
 
 COPY package*.json ./
-RUN npm ci
+RUN npm install
 
 COPY . .
 RUN node set-env.js && npm run build -- --configuration production
