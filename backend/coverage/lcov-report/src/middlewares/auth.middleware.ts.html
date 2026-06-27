@@ -174,7 +174,7 @@ export const authMiddleware = (req: AuthenticatedRequest, res: Response, next: N
 &nbsp;
   const token = authHeader.split(' ')[1];
   try {
-    const secret = process.env.JWT_SECRET || <span class="branch-1 cbranch-no" title="branch not covered" >'supersecretlongstringforjsonwebtokenurvaseoportal';</span>
+    const secret = process.env.JWT_SECRET || <span class="branch-1 cbranch-no" title="branch not covered" >'supersecretlongstringforjsonwebtokenecotecportal';</span>
     const decoded = jwt.verify(token, secret) as AuthenticatedRequest['user'];
     req.user = decoded;
     next();

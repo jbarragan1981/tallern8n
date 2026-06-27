@@ -43,7 +43,7 @@ const authMiddleware = (req, res, next) => {
     }
     const token = authHeader.split(' ')[1];
     try {
-        const secret = process.env.JWT_SECRET || 'supersecretlongstringforjsonwebtokenurvaseoportal';
+        const secret = process.env.JWT_SECRET || 'supersecretlongstringforjsonwebtokenecotecportal';
         const decoded = jwt.verify(token, secret);
         req.user = decoded;
         next();

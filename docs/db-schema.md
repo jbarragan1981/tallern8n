@@ -1,4 +1,4 @@
-# Esquema de base de datos — Portal de Incidencias URVASEO
+# Esquema de base de datos — Portal de Incidencias ECOTEC
 
 > **Fuente de verdad del modelo de datos.** Cualquier tarea de backend debe respetar
 > esta estructura. Proviene base existente el portal web solo la mapea con

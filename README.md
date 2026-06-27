@@ -1,6 +1,6 @@
-# Portal de Incidencias URVASEO
+# Portal de Incidencias ECOTEC
 
-Este es el repositorio del **Portal de Incidencias URVASEO**, una plataforma para reportar y gestionar incidencias (novedades, proyectos y comentarios).
+Este es el repositorio del **Portal de Incidencias ECOTEC**, una plataforma para reportar y gestionar incidencias (novedades, proyectos y comentarios).
 
 ## Estructura del Proyecto
 
@@ -66,11 +66,11 @@ Como alternativa de escalabilidad a futuro, el monorepo puede dividirse en **rep
 
 ```mermaid
 graph TD
-    subgraph Repo_Frontend ["Repositorio: urvaseo-frontend"]
+    subgraph Repo_Frontend ["Repositorio: ecotec-frontend"]
         FE["Angular SPA App"]
     end
 
-    subgraph Repo_Backend ["Repositorio: urvaseo-backend"]
+    subgraph Repo_Backend ["Repositorio: ecotec-backend"]
         BE["Express API REST"]
     end
 

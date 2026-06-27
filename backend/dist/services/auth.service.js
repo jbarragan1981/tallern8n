@@ -86,7 +86,7 @@ class AuthService {
             err.status = 401;
             throw err;
         }
-        const secret = process.env.JWT_SECRET || 'supersecretlongstringforjsonwebtokenurvaseoportal';
+        const secret = process.env.JWT_SECRET || 'supersecretlongstringforjsonwebtokenecotecportal';
         const expires = process.env.JWT_EXPIRES || '2h';
         const token = jwt.sign({ id: user.id, nombre: user.nombre, email: user.email, rol: user.rol }, secret, { expiresIn: expires });
         // eslint-disable-next-line @typescript-eslint/no-unused-vars
